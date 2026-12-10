@@ -22,3 +22,11 @@ Scroll down and click the Create repository button.
 
 ## Tool Rationale
 I choose Canva because it offers ready-to-use templates and a simple drag-and-drop interface, which is friendly for student event organizers without professional design skills. It supports direct PDF export, which matches the common requirement of sharing event materials.
+
+
+# Canva Poster Tutorial Project
+This repository contains a quick-start guide for making event posters and exporting PDF files on Canva.
+
+👉 [Quick Start Guide](./quick-start.md)
+
+This guide adopts the standard quick-start structure with preparation steps, numbered operations and a final success check. It serves student event organisers who need to design posters for academic sharing activities.
