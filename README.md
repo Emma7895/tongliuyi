@@ -30,3 +30,7 @@ This repository contains a quick-start guide for making event posters and export
 👉 [Quick Start Guide](./quick-start.md)
 
 This guide adopts the standard quick-start structure with preparation steps, numbered operations and a final success check. It serves student event organisers who need to design posters for academic sharing activities.
+
+## Guides
+- [Quick start](quick-start.md)
+- [User guide](user-guide.md)
