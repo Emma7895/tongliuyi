@@ -34,3 +34,4 @@ This guide adopts the standard quick-start structure with preparation steps, num
 ## Guides
 - [Quick start](quick-start.md)
 - [User guide](user-guide.md)
+- [FAQ](faq.md)
